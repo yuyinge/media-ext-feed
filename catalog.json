@@ -31,27 +31,27 @@
     {
       "id": "mv-aggregator",
       "name": "MV 聚合",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "4 平台免 Cookie 真实协议 MV 剧场插件（QQ音乐/网易云/酷狗/酷我，Rust 原生二进制）：支持并发聚合检索、MP4 tkhd/avc1 清晰度探测、VIP 画质锁定提示、HMAC 短时效令牌防开放代理 + Pinned DNS 防 SSRF + Range/206 流式与封面反代、OpenSubsonic om-* 桥接，并支持经宿主 /api/plugin/ingest/submit 提交 MV 单点入库意图。",
       "capabilities": [
         "mv",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/mv-aggregator-1.0.5-linux-amd64.tar.gz",
-      "sha256": "090e68c8c9e065b49e0d722e02f32e3b4bc9ba72c63b08358dd980fd19be6403",
-      "size": 2138517,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-2/mv-aggregator-1.0.6-linux-amd64.tar.gz",
+      "sha256": "d52d395661939141ceddc53cf70d80d0b1d6eca4ec516cc7a3d3fc1dcb59c1d5",
+      "size": 2155861,
       "downloads": {
         "linux-amd64": {
-          "file": "mv-aggregator-1.0.5-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/mv-aggregator-1.0.5-linux-amd64.tar.gz",
-          "sha256": "090e68c8c9e065b49e0d722e02f32e3b4bc9ba72c63b08358dd980fd19be6403",
-          "size": 2138517
+          "file": "mv-aggregator-1.0.6-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-2/mv-aggregator-1.0.6-linux-amd64.tar.gz",
+          "sha256": "d52d395661939141ceddc53cf70d80d0b1d6eca4ec516cc7a3d3fc1dcb59c1d5",
+          "size": 2155861
         },
         "linux-arm64": {
-          "file": "mv-aggregator-1.0.5-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/mv-aggregator-1.0.5-linux-arm64.tar.gz",
-          "sha256": "46038e43fa89ace619590710a9dbe15d69a5d0755f711ed1ebc158a45643d389",
-          "size": 1971763
+          "file": "mv-aggregator-1.0.6-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-2/mv-aggregator-1.0.6-linux-arm64.tar.gz",
+          "sha256": "c3cbbb31810e2a8f9a5ef6685c67a4b41647029d02c4bbc7bb782a52e412a2f8",
+          "size": 1990865
         }
       }
     },
