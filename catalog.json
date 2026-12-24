@@ -4,27 +4,27 @@
     {
       "id": "chart-sync",
       "name": "榜单追更与边听边存",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "单平台切换浏览 6 平台官方榜单与 Top3 预览（五大国内平台接口全修复 + Billboard 多源兜底）+ Core 批量索引匹配秒级 16 榜追更 + 页面内自定义每日追更时间与快捷策略设置 + FLAC 无损铁令 + Core 单点 .m3u8 导出 + 边听边存真联动队列插件（Rust 原生静态二进制）。",
       "capabilities": [
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-3/chart-sync-1.0.8-linux-amd64.tar.gz",
-      "sha256": "b8db2c5139e982f1f81eec99b2b5a25ffe7e427b90d6aa2d644a5e7844d02267",
-      "size": 2234936,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/chart-sync-1.0.9-linux-amd64.tar.gz",
+      "sha256": "18c5fb04a3b0c1fdda7cc04e290aa5d9418b820afda129111dd28415ec43b57b",
+      "size": 2250572,
       "downloads": {
         "linux-amd64": {
-          "file": "chart-sync-1.0.8-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-3/chart-sync-1.0.8-linux-amd64.tar.gz",
-          "sha256": "b8db2c5139e982f1f81eec99b2b5a25ffe7e427b90d6aa2d644a5e7844d02267",
-          "size": 2234936
+          "file": "chart-sync-1.0.9-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/chart-sync-1.0.9-linux-amd64.tar.gz",
+          "sha256": "18c5fb04a3b0c1fdda7cc04e290aa5d9418b820afda129111dd28415ec43b57b",
+          "size": 2250572
         },
         "linux-arm64": {
-          "file": "chart-sync-1.0.8-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24-3/chart-sync-1.0.8-linux-arm64.tar.gz",
-          "sha256": "a007eb53c9493fd6c65f5efb9dd5d9919fc4743e47f339014d83675c7feb3de4",
-          "size": 2061985
+          "file": "chart-sync-1.0.9-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/chart-sync-1.0.9-linux-arm64.tar.gz",
+          "sha256": "9ebba9c37e70cd10cb058b30f6ed792ff4afa1e218c7d5f5e108b23765011312",
+          "size": 2073872
         }
       }
     },
@@ -112,27 +112,27 @@
     {
       "id": "script-source-runner",
       "name": "音源管理",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/script-source-runner-1.1.3-linux-amd64.tar.gz",
-      "sha256": "c0dc8b335ca12f2dc0c49138fd78e7d924fad4cb927e02a2c65e758ea32eab6b",
-      "size": 3121252,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/script-source-runner-1.1.4-linux-amd64.tar.gz",
+      "sha256": "b7d02a45f0ea01918c372e1067ea1b8c7ea6e18066b42525cccf96f0cf1b4917",
+      "size": 3156594,
       "downloads": {
         "linux-amd64": {
-          "file": "script-source-runner-1.1.3-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/script-source-runner-1.1.3-linux-amd64.tar.gz",
-          "sha256": "c0dc8b335ca12f2dc0c49138fd78e7d924fad4cb927e02a2c65e758ea32eab6b",
-          "size": 3121252
+          "file": "script-source-runner-1.1.4-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/script-source-runner-1.1.4-linux-amd64.tar.gz",
+          "sha256": "b7d02a45f0ea01918c372e1067ea1b8c7ea6e18066b42525cccf96f0cf1b4917",
+          "size": 3156594
         },
         "linux-arm64": {
-          "file": "script-source-runner-1.1.3-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.24/script-source-runner-1.1.3-linux-arm64.tar.gz",
-          "sha256": "8058d9ebfa626a29214370be9ecb8360351859034e8d50607419700626bff330",
-          "size": 2879433
+          "file": "script-source-runner-1.1.4-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25/script-source-runner-1.1.4-linux-arm64.tar.gz",
+          "sha256": "dfa4d6679705c1500b6042bfa6599ad2e6a0301985d9a3ce59058f27f940f0c3",
+          "size": 2912156
         }
       }
     }
