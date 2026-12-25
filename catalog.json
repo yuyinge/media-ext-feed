@@ -2,6 +2,32 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "cast-xiaomi",
+      "name": "小米音箱投屏与小爱点歌",
+      "version": "1.0.0",
+      "description": "小米/小爱音箱局域网投屏播控、队列防循环守护、小爱语音点歌 Local-First 接管与纯 Rust 内置 FLAC 自动转 320kbps MP3 伴生流服务（Rust 原生静态二进制，进程外零密钥隔离，严守文件所有权单点）。",
+      "capabilities": [
+        "ui"
+      ],
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-1/cast-xiaomi-1.0.0-linux-amd64.tar.gz",
+      "sha256": "b089bc8ffd2b050a852af43e4c12198a974d21c4411d8e272dd60e2905693c97",
+      "size": 2687139,
+      "downloads": {
+        "linux-amd64": {
+          "file": "cast-xiaomi-1.0.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-1/cast-xiaomi-1.0.0-linux-amd64.tar.gz",
+          "sha256": "b089bc8ffd2b050a852af43e4c12198a974d21c4411d8e272dd60e2905693c97",
+          "size": 2687139
+        },
+        "linux-arm64": {
+          "file": "cast-xiaomi-1.0.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-1/cast-xiaomi-1.0.0-linux-arm64.tar.gz",
+          "sha256": "472db51201695ac57401c23d2b5687fc48881cfdf429d89a147f2786bb6d2310",
+          "size": 2480384
+        }
+      }
+    },
+    {
       "id": "chart-sync",
       "name": "榜单追更与边听边存",
       "version": "1.1.2",
