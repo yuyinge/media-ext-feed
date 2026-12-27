@@ -2,6 +2,33 @@
   "schema_version": 1,
   "plugins": [
     {
+      "id": "apple-music",
+      "name": "Apple Music 多区元数据与逐字歌词",
+      "version": "1.0.0",
+      "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表与原生 TTML 逐字/译文/音译歌词插件（零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
+      "capabilities": [
+        "source",
+        "metadata"
+      ],
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-amd64.tar.gz",
+      "sha256": "85407925f24440a469ea962739bf7b67f46835592e5183bccaa38c37dd3bfe38",
+      "size": 1912703,
+      "downloads": {
+        "linux-amd64": {
+          "file": "apple-music-1.0.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-amd64.tar.gz",
+          "sha256": "85407925f24440a469ea962739bf7b67f46835592e5183bccaa38c37dd3bfe38",
+          "size": 1912703
+        },
+        "linux-arm64": {
+          "file": "apple-music-1.0.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-arm64.tar.gz",
+          "sha256": "f7235f82d6226fdb38f9283193e3221e6536310e7d163eecc8c25d198b95cc98",
+          "size": 1763379
+        }
+      }
+    },
+    {
       "id": "cast-xiaomi",
       "name": "小米音箱投屏与小爱点歌",
       "version": "1.0.1",
