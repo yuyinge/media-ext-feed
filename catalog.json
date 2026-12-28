@@ -31,26 +31,26 @@
     {
       "id": "cast-xiaomi",
       "name": "小米音箱投屏与小爱点歌",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "小米/小爱音箱局域网投屏播控、队列防循环守护、小爱语音点歌 Local-First 接管与纯 Rust 内置 FLAC 自动转 320kbps MP3 伴生流服务（Rust 原生静态二进制，进程外零密钥隔离，严守文件所有权单点）。",
       "capabilities": [
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-2/cast-xiaomi-1.0.1-linux-amd64.tar.gz",
-      "sha256": "e5201a07c5a3ded2750f4377a87f4eecd41f5c44f5e927f68ac0c637e3f5b210",
-      "size": 2692255,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-4/cast-xiaomi-1.0.2-linux-amd64.tar.gz",
+      "sha256": "6f17de91fca55e7421ce71a50874781dde21427768d7b2565b3c6a6877df4ba0",
+      "size": 2700106,
       "downloads": {
         "linux-amd64": {
-          "file": "cast-xiaomi-1.0.1-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-2/cast-xiaomi-1.0.1-linux-amd64.tar.gz",
-          "sha256": "e5201a07c5a3ded2750f4377a87f4eecd41f5c44f5e927f68ac0c637e3f5b210",
-          "size": 2692255
+          "file": "cast-xiaomi-1.0.2-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-4/cast-xiaomi-1.0.2-linux-amd64.tar.gz",
+          "sha256": "6f17de91fca55e7421ce71a50874781dde21427768d7b2565b3c6a6877df4ba0",
+          "size": 2700106
         },
         "linux-arm64": {
-          "file": "cast-xiaomi-1.0.1-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.26-2/cast-xiaomi-1.0.1-linux-arm64.tar.gz",
-          "sha256": "5f1c1acd94f4a69a5cb085473c71c42003bea0690162d76261d5b1eb5327ed38",
-          "size": 2487306
+          "file": "cast-xiaomi-1.0.2-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-4/cast-xiaomi-1.0.2-linux-arm64.tar.gz",
+          "sha256": "8d0adde567ef72edb526ab0bb198841ef8a59ef97fc7631ff82a71122a5dcad2",
+          "size": 2495020
         }
       }
     },
