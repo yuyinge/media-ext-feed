@@ -1,5 +1,5 @@
-85407925f24440a469ea962739bf7b67f46835592e5183bccaa38c37dd3bfe38  apple-music-1.0.0-linux-amd64.tar.gz
-f7235f82d6226fdb38f9283193e3221e6536310e7d163eecc8c25d198b95cc98  apple-music-1.0.0-linux-arm64.tar.gz
+483a75724d3930a175e91abda53bbbd76ed020e45379dca0502939b49cd2f45d  apple-music-1.1.0-linux-amd64.tar.gz
+fbfeb3811b552e064728d10bdde66c99359031e7bebf521e3599ae4d53f2f646  apple-music-1.1.0-linux-arm64.tar.gz
 b7a6aed7d2de3a1cc98bf651b66a5a236ddc352532df53b29591ef65af728eff  cast-xiaomi-1.0.3-linux-amd64.tar.gz
 cd05dd17da8b85b843a5a47b0bada86bdae4babbb3f61f62705e4d8110a2f458  cast-xiaomi-1.0.3-linux-arm64.tar.gz
 6dfe43af38778123d518e254834648556a0fd94d817495f8c77d3629076ce5e3  chart-sync-1.1.5-linux-amd64.tar.gz
@@ -8,7 +8,7 @@ c3e789dad20fed84f0924064198f04a7bb6a7d4c1f25bec38742d1a1ddac6e45  chart-sync-1.1
 201023f29e4d74e0d56ae305e4b3bc5dbab3477a82bdadf15ce046b7f540c756  mv-aggregator-1.0.7-linux-arm64.tar.gz
 e22b233596a2acb207bb14c6158795d27c8930be88e180681a0624a7048236bf  netease-sync-1.1.5-linux-amd64.tar.gz
 3339b538b59854f61aa25bd7c7d92077252f9ec644d352ef7507cf8e871cf9d8  netease-sync-1.1.5-linux-arm64.tar.gz
-bb2dacec3676229944c62ef6d229296dcc1fa2985dfafe33d9eb62722cac632a  online-sources-1.0.7-linux-amd64.tar.gz
-f8db08cebed44b0afa284f9af7a9339395be84df958dff5337ffbc7a3675b7a9  online-sources-1.0.7-linux-arm64.tar.gz
+824269516d260ded28961d486c48252969aa4a87985766d9cfed8a48b60501cc  online-sources-1.0.8-linux-amd64.tar.gz
+f3972df6e1b5482d6664ff82926d71050029f7399e4c92dcda35d111cbc2750c  online-sources-1.0.8-linux-arm64.tar.gz
 a6ea66fe233d8dadcfb6a7c540a6aa2c735876dfa76dea25de3420a9d5da0fbb  script-source-runner-1.1.7-linux-amd64.tar.gz
 bd8c1736203d1d81284b73686346126604fd3fa2b5296cd77b1c788cf539b04f  script-source-runner-1.1.7-linux-arm64.tar.gz

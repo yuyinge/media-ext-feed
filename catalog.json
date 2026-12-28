@@ -4,27 +4,27 @@
     {
       "id": "apple-music",
       "name": "Apple Music 多区元数据与逐字歌词",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表与原生 TTML 逐字/译文/音译歌词插件（零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-amd64.tar.gz",
-      "sha256": "85407925f24440a469ea962739bf7b67f46835592e5183bccaa38c37dd3bfe38",
-      "size": 1912703,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-amd64.tar.gz",
+      "sha256": "483a75724d3930a175e91abda53bbbd76ed020e45379dca0502939b49cd2f45d",
+      "size": 1950514,
       "downloads": {
         "linux-amd64": {
-          "file": "apple-music-1.0.0-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-amd64.tar.gz",
-          "sha256": "85407925f24440a469ea962739bf7b67f46835592e5183bccaa38c37dd3bfe38",
-          "size": 1912703
+          "file": "apple-music-1.1.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-amd64.tar.gz",
+          "sha256": "483a75724d3930a175e91abda53bbbd76ed020e45379dca0502939b49cd2f45d",
+          "size": 1950514
         },
         "linux-arm64": {
-          "file": "apple-music-1.0.0-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-1/apple-music-1.0.0-linux-arm64.tar.gz",
-          "sha256": "f7235f82d6226fdb38f9283193e3221e6536310e7d163eecc8c25d198b95cc98",
-          "size": 1763379
+          "file": "apple-music-1.1.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-arm64.tar.gz",
+          "sha256": "fbfeb3811b552e064728d10bdde66c99359031e7bebf521e3599ae4d53f2f646",
+          "size": 1799204
         }
       }
     },
@@ -138,27 +138,27 @@
     {
       "id": "online-sources",
       "name": "多平台在线音乐检索与元数据",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "description": "进程外零依赖五平台（网易云/QQ音乐/酷狗/酷我/咪咕，Rust 原生二进制）并发在线音乐搜索（单曲/专辑/歌手/歌单/榜单）、详情拉取、发现页与元数据/封面/歌词补全插件（Pinned DNS 防 SSRF、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-3/online-sources-1.0.7-linux-amd64.tar.gz",
-      "sha256": "bb2dacec3676229944c62ef6d229296dcc1fa2985dfafe33d9eb62722cac632a",
-      "size": 2096226,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-amd64.tar.gz",
+      "sha256": "824269516d260ded28961d486c48252969aa4a87985766d9cfed8a48b60501cc",
+      "size": 2157252,
       "downloads": {
         "linux-amd64": {
-          "file": "online-sources-1.0.7-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-3/online-sources-1.0.7-linux-amd64.tar.gz",
-          "sha256": "bb2dacec3676229944c62ef6d229296dcc1fa2985dfafe33d9eb62722cac632a",
-          "size": 2096226
+          "file": "online-sources-1.0.8-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-amd64.tar.gz",
+          "sha256": "824269516d260ded28961d486c48252969aa4a87985766d9cfed8a48b60501cc",
+          "size": 2157252
         },
         "linux-arm64": {
-          "file": "online-sources-1.0.7-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-3/online-sources-1.0.7-linux-arm64.tar.gz",
-          "sha256": "f8db08cebed44b0afa284f9af7a9339395be84df958dff5337ffbc7a3675b7a9",
-          "size": 1929101
+          "file": "online-sources-1.0.8-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-arm64.tar.gz",
+          "sha256": "f3972df6e1b5482d6664ff82926d71050029f7399e4c92dcda35d111cbc2750c",
+          "size": 1984548
         }
       }
     },
