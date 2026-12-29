@@ -4,27 +4,27 @@
     {
       "id": "apple-music",
       "name": "Apple Music 多区元数据与逐字歌词",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表与原生 TTML 逐字/译文/音译歌词插件（零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-amd64.tar.gz",
-      "sha256": "483a75724d3930a175e91abda53bbbd76ed020e45379dca0502939b49cd2f45d",
-      "size": 1950514,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-amd64.tar.gz",
+      "sha256": "8bfca45b9af7cb69bf53b720eddd00673dd918cee2d235c28fdf3b5c070b47c0",
+      "size": 1951218,
       "downloads": {
         "linux-amd64": {
-          "file": "apple-music-1.1.0-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-amd64.tar.gz",
-          "sha256": "483a75724d3930a175e91abda53bbbd76ed020e45379dca0502939b49cd2f45d",
-          "size": 1950514
+          "file": "apple-music-1.1.1-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-amd64.tar.gz",
+          "sha256": "8bfca45b9af7cb69bf53b720eddd00673dd918cee2d235c28fdf3b5c070b47c0",
+          "size": 1951218
         },
         "linux-arm64": {
-          "file": "apple-music-1.1.0-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/apple-music-1.1.0-linux-arm64.tar.gz",
-          "sha256": "fbfeb3811b552e064728d10bdde66c99359031e7bebf521e3599ae4d53f2f646",
-          "size": 1799204
+          "file": "apple-music-1.1.1-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-arm64.tar.gz",
+          "sha256": "3fc92ef03b13efc57e86f7dab8e23dac5cffc0bfa755732a0365e37c5ba33742",
+          "size": 1799555
         }
       }
     },
