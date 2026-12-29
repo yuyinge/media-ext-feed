@@ -138,27 +138,27 @@
     {
       "id": "online-sources",
       "name": "多平台在线音乐检索与元数据",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "进程外零依赖五平台（网易云/QQ音乐/酷狗/酷我/咪咕，Rust 原生二进制）并发在线音乐搜索（单曲/专辑/歌手/歌单/榜单）、详情拉取、发现页与元数据/封面/歌词补全插件（Pinned DNS 防 SSRF、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-amd64.tar.gz",
-      "sha256": "824269516d260ded28961d486c48252969aa4a87985766d9cfed8a48b60501cc",
-      "size": 2157252,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-amd64.tar.gz",
+      "sha256": "693d9f91de5a73664a9556b68574fd79cf178ef1aa599347d91fd80df4039f55",
+      "size": 2189333,
       "downloads": {
         "linux-amd64": {
-          "file": "online-sources-1.0.8-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-amd64.tar.gz",
-          "sha256": "824269516d260ded28961d486c48252969aa4a87985766d9cfed8a48b60501cc",
-          "size": 2157252
+          "file": "online-sources-1.0.9-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-amd64.tar.gz",
+          "sha256": "693d9f91de5a73664a9556b68574fd79cf178ef1aa599347d91fd80df4039f55",
+          "size": 2189333
         },
         "linux-arm64": {
-          "file": "online-sources-1.0.8-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-2/online-sources-1.0.8-linux-arm64.tar.gz",
-          "sha256": "f3972df6e1b5482d6664ff82926d71050029f7399e4c92dcda35d111cbc2750c",
-          "size": 1984548
+          "file": "online-sources-1.0.9-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-arm64.tar.gz",
+          "sha256": "8fd54d49abe9d71762ca719601121b05fd190f39021e15746e86ba928d0f4521",
+          "size": 2014980
         }
       }
     },
