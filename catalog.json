@@ -57,27 +57,27 @@
     {
       "id": "chart-sync",
       "name": "榜单追更与边听边存",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "description": "单平台切换浏览 6 平台官方榜单与 Top3 预览（五大国内平台接口全修复 + Billboard 多源兜底）+ Core 批量索引匹配秒级 16 榜追更 + 页面内自定义每日追更时间与快捷策略设置 + FLAC 无损铁令 + Core 单点 .m3u8 导出 + 边听边存真联动队列插件（Rust 原生静态二进制）。",
       "capabilities": [
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-2/chart-sync-1.1.5-linux-amd64.tar.gz",
-      "sha256": "6dfe43af38778123d518e254834648556a0fd94d817495f8c77d3629076ce5e3",
-      "size": 3262843,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-amd64.tar.gz",
+      "sha256": "47671ab27f6c6ce49a58242aea949fc363c5abf058b80386299fa5cc8b82aac2",
+      "size": 3271934,
       "downloads": {
         "linux-amd64": {
-          "file": "chart-sync-1.1.5-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-2/chart-sync-1.1.5-linux-amd64.tar.gz",
-          "sha256": "6dfe43af38778123d518e254834648556a0fd94d817495f8c77d3629076ce5e3",
-          "size": 3262843
+          "file": "chart-sync-1.1.6-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-amd64.tar.gz",
+          "sha256": "47671ab27f6c6ce49a58242aea949fc363c5abf058b80386299fa5cc8b82aac2",
+          "size": 3271934
         },
         "linux-arm64": {
-          "file": "chart-sync-1.1.5-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.28-2/chart-sync-1.1.5-linux-arm64.tar.gz",
-          "sha256": "c3e789dad20fed84f0924064198f04a7bb6a7d4c1f25bec38742d1a1ddac6e45",
-          "size": 3049635
+          "file": "chart-sync-1.1.6-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-arm64.tar.gz",
+          "sha256": "6d5fdd693a1f846cd0aeb638ac0f96b0c6a4fe1c1907029391b1759651095bd5",
+          "size": 3055600
         }
       }
     },
