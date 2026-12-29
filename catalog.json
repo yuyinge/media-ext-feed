@@ -4,80 +4,81 @@
     {
       "id": "apple-music",
       "name": "Apple Music 多区元数据与逐字歌词",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表与原生 TTML 逐字/译文/音译歌词插件（零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-amd64.tar.gz",
-      "sha256": "8bfca45b9af7cb69bf53b720eddd00673dd918cee2d235c28fdf3b5c070b47c0",
-      "size": 1951218,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-amd64.tar.gz",
+      "sha256": "ad9081ec1dbf342d335a02e6f14e68f91d258813bb88b180f8ceaae9fd66424d",
+      "size": 1951143,
       "downloads": {
         "linux-amd64": {
-          "file": "apple-music-1.1.1-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-amd64.tar.gz",
-          "sha256": "8bfca45b9af7cb69bf53b720eddd00673dd918cee2d235c28fdf3b5c070b47c0",
-          "size": 1951218
+          "file": "apple-music-1.1.2-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-amd64.tar.gz",
+          "sha256": "ad9081ec1dbf342d335a02e6f14e68f91d258813bb88b180f8ceaae9fd66424d",
+          "size": 1951143
         },
         "linux-arm64": {
-          "file": "apple-music-1.1.1-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-7/apple-music-1.1.1-linux-arm64.tar.gz",
-          "sha256": "3fc92ef03b13efc57e86f7dab8e23dac5cffc0bfa755732a0365e37c5ba33742",
-          "size": 1799555
+          "file": "apple-music-1.1.2-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-arm64.tar.gz",
+          "sha256": "8775ba3c5c0f24ae2ef2add89878909ee053ac61cc099dd58aa18acb0ab835ee",
+          "size": 1799772
         }
       }
     },
     {
       "id": "cast-xiaomi",
       "name": "小米音箱投屏与小爱点歌",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "小米/小爱音箱局域网投屏播控、队列防循环守护、小爱语音点歌 Local-First 接管与纯 Rust 内置 FLAC 自动转 320kbps MP3 伴生流服务（Rust 原生静态二进制，进程外零密钥隔离，严守文件所有权单点）。",
       "capabilities": [
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-6/cast-xiaomi-1.0.5-linux-amd64.tar.gz",
-      "sha256": "e7d1fa1381c7a7a0900c55303a3c4fa49507bf71a79d2c9f01c61660dbf0cfa3",
-      "size": 2780849,
+      "autostart": true,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-amd64.tar.gz",
+      "sha256": "62d3a5b17dae0844c118f290957695734b2f09b81fe0f5d369de84a8210c41f1",
+      "size": 2781475,
       "downloads": {
         "linux-amd64": {
-          "file": "cast-xiaomi-1.0.5-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-6/cast-xiaomi-1.0.5-linux-amd64.tar.gz",
-          "sha256": "e7d1fa1381c7a7a0900c55303a3c4fa49507bf71a79d2c9f01c61660dbf0cfa3",
-          "size": 2780849
+          "file": "cast-xiaomi-1.0.6-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-amd64.tar.gz",
+          "sha256": "62d3a5b17dae0844c118f290957695734b2f09b81fe0f5d369de84a8210c41f1",
+          "size": 2781475
         },
         "linux-arm64": {
-          "file": "cast-xiaomi-1.0.5-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-6/cast-xiaomi-1.0.5-linux-arm64.tar.gz",
-          "sha256": "15bd47539a79c24c4ebf505928bdb5d3f7c3eacf489d64b1989fdc10b757a232",
-          "size": 2568952
+          "file": "cast-xiaomi-1.0.6-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-arm64.tar.gz",
+          "sha256": "941e8c18e74259f76c3afb2fcf20eb1f4843ee136b73f60c1583e3faf16d67d5",
+          "size": 2569977
         }
       }
     },
     {
       "id": "chart-sync",
       "name": "榜单追更与边听边存",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "description": "单平台切换浏览 6 平台官方榜单与 Top3 预览（五大国内平台接口全修复 + Billboard 多源兜底）+ Core 批量索引匹配秒级 16 榜追更 + 页面内自定义每日追更时间与快捷策略设置 + FLAC 无损铁令 + Core 单点 .m3u8 导出 + 边听边存真联动队列插件（Rust 原生静态二进制）。",
       "capabilities": [
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-amd64.tar.gz",
-      "sha256": "47671ab27f6c6ce49a58242aea949fc363c5abf058b80386299fa5cc8b82aac2",
-      "size": 3271934,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/chart-sync-1.1.7-linux-amd64.tar.gz",
+      "sha256": "ba92441b5e53355d3f12375c7f61b6815c7eca19164a2943b17466c81f5f9b98",
+      "size": 3312583,
       "downloads": {
         "linux-amd64": {
-          "file": "chart-sync-1.1.6-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-amd64.tar.gz",
-          "sha256": "47671ab27f6c6ce49a58242aea949fc363c5abf058b80386299fa5cc8b82aac2",
-          "size": 3271934
+          "file": "chart-sync-1.1.7-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/chart-sync-1.1.7-linux-amd64.tar.gz",
+          "sha256": "ba92441b5e53355d3f12375c7f61b6815c7eca19164a2943b17466c81f5f9b98",
+          "size": 3312583
         },
         "linux-arm64": {
-          "file": "chart-sync-1.1.6-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-5/chart-sync-1.1.6-linux-arm64.tar.gz",
-          "sha256": "6d5fdd693a1f846cd0aeb638ac0f96b0c6a4fe1c1907029391b1759651095bd5",
-          "size": 3055600
+          "file": "chart-sync-1.1.7-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/chart-sync-1.1.7-linux-arm64.tar.gz",
+          "sha256": "62b48ff06aa6b197fba7b485baf49b51c487899d2967d3201b9de94556eae1c6",
+          "size": 3096697
         }
       }
     },
@@ -165,27 +166,28 @@
     {
       "id": "script-source-runner",
       "name": "音源管理",
-      "version": "1.1.7",
-      "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
+      "version": "1.1.8",
+      "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、URL 订阅定时自动更新（沙箱预检 + 一键回滚）、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
+        "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.27-5/script-source-runner-1.1.7-linux-amd64.tar.gz",
-      "sha256": "a6ea66fe233d8dadcfb6a7c540a6aa2c735876dfa76dea25de3420a9d5da0fbb",
-      "size": 3208215,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-amd64.tar.gz",
+      "sha256": "9e24fc6aae4bfd701444823f49f0d40ac6def44210dedc140259da72f49419b8",
+      "size": 3325403,
       "downloads": {
         "linux-amd64": {
-          "file": "script-source-runner-1.1.7-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.27-5/script-source-runner-1.1.7-linux-amd64.tar.gz",
-          "sha256": "a6ea66fe233d8dadcfb6a7c540a6aa2c735876dfa76dea25de3420a9d5da0fbb",
-          "size": 3208215
+          "file": "script-source-runner-1.1.8-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-amd64.tar.gz",
+          "sha256": "9e24fc6aae4bfd701444823f49f0d40ac6def44210dedc140259da72f49419b8",
+          "size": 3325403
         },
         "linux-arm64": {
-          "file": "script-source-runner-1.1.7-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.27-5/script-source-runner-1.1.7-linux-arm64.tar.gz",
-          "sha256": "bd8c1736203d1d81284b73686346126604fd3fa2b5296cd77b1c788cf539b04f",
-          "size": 2956413
+          "file": "script-source-runner-1.1.8-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-arm64.tar.gz",
+          "sha256": "c88a1f534a8e429ec689cf242eae0451bf75cf78369cc14aa1405ccb02c0594a",
+          "size": 3069006
         }
       }
     }
