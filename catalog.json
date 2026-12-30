@@ -139,57 +139,71 @@
     {
       "id": "online-sources",
       "name": "多平台在线音乐检索与元数据",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "description": "进程外零依赖五平台（网易云/QQ音乐/酷狗/酷我/咪咕，Rust 原生二进制）并发在线音乐搜索（单曲/专辑/歌手/歌单/榜单）、详情拉取、发现页与元数据/封面/歌词补全插件（Pinned DNS 防 SSRF、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-amd64.tar.gz",
-      "sha256": "693d9f91de5a73664a9556b68574fd79cf178ef1aa599347d91fd80df4039f55",
-      "size": 2189333,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/online-sources-1.0.10-linux-amd64.tar.gz",
+      "sha256": "36a7157e24b098b6aaeefa0f76e74de8456761c7e554bae22578aacfedcdb427",
+      "size": 2189467,
       "downloads": {
         "linux-amd64": {
-          "file": "online-sources-1.0.9-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-amd64.tar.gz",
-          "sha256": "693d9f91de5a73664a9556b68574fd79cf178ef1aa599347d91fd80df4039f55",
-          "size": 2189333
+          "file": "online-sources-1.0.10-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/online-sources-1.0.10-linux-amd64.tar.gz",
+          "sha256": "36a7157e24b098b6aaeefa0f76e74de8456761c7e554bae22578aacfedcdb427",
+          "size": 2189467
         },
         "linux-arm64": {
-          "file": "online-sources-1.0.9-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.29-3/online-sources-1.0.9-linux-arm64.tar.gz",
-          "sha256": "8fd54d49abe9d71762ca719601121b05fd190f39021e15746e86ba928d0f4521",
-          "size": 2014980
+          "file": "online-sources-1.0.10-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/online-sources-1.0.10-linux-arm64.tar.gz",
+          "sha256": "32d0180a79a48f3ecc34acd48e6cc816cc3fe4fba9cdf07088935f6b31df4184",
+          "size": 2015071
         }
-      }
+      },
+      "recommended_companions": [
+        {
+          "id": "script-source-runner",
+          "name": "音源管理",
+          "reason": "提供在线曲库与榜单试听、下载所需的音频播放链接解析能力，推荐一起安装"
+        }
+      ]
     },
     {
       "id": "script-source-runner",
       "name": "音源管理",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：纯 QuickJS-NG 零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、URL 订阅定时自动更新（沙箱预检 + 一键回滚）、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-3/script-source-runner-1.2.1-linux-amd64.tar.gz",
-      "sha256": "e0c0221790b2053aadd79b1eb405f79c992898ddac5c9bd1439aec926d32f339",
-      "size": 3198008,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/script-source-runner-1.2.2-linux-amd64.tar.gz",
+      "sha256": "e9532085a25f09e9bac68f4fe64fe19c6f81a79139202789016002c92e781967",
+      "size": 3213384,
       "downloads": {
         "linux-amd64": {
-          "file": "script-source-runner-1.2.1-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-3/script-source-runner-1.2.1-linux-amd64.tar.gz",
-          "sha256": "e0c0221790b2053aadd79b1eb405f79c992898ddac5c9bd1439aec926d32f339",
-          "size": 3198008
+          "file": "script-source-runner-1.2.2-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/script-source-runner-1.2.2-linux-amd64.tar.gz",
+          "sha256": "e9532085a25f09e9bac68f4fe64fe19c6f81a79139202789016002c92e781967",
+          "size": 3213384
         },
         "linux-arm64": {
-          "file": "script-source-runner-1.2.1-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-3/script-source-runner-1.2.1-linux-arm64.tar.gz",
-          "sha256": "ae07cf5665709fa07e304300ff02eafa13eb71747e5d53b01a6d97afff29982e",
-          "size": 2949426
+          "file": "script-source-runner-1.2.2-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-4/script-source-runner-1.2.2-linux-arm64.tar.gz",
+          "sha256": "f0cb9eb5ca9ab98085cf0053c57a774ebf8134d867a442e3a31247add041639e",
+          "size": 2965624
         }
-      }
+      },
+      "recommended_companions": [
+        {
+          "id": "online-sources",
+          "name": "多平台在线音乐检索与元数据",
+          "reason": "提供多平台在线搜索、歌手与专辑浏览及曲目发现能力，搭配音源管理即可一键试听"
+        }
+      ]
     }
   ]
 }
