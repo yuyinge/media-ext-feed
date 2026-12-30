@@ -3,55 +3,55 @@
   "plugins": [
     {
       "id": "apple-music",
-      "name": "Apple Music 多区元数据与逐字歌词",
-      "version": "1.1.2",
-      "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表与原生 TTML 逐字/译文/音译歌词插件（零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
+      "name": "Apple Music 多区元数据、逐字歌词与 BYO 无损旁路",
+      "version": "1.2.0",
+      "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表、原生 TTML 逐字歌词、零配额 audioTraits 无损规格预检与可选用户自备（BYO）旁路无损调度插件（0 AGPL/GPL、零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "metadata"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-amd64.tar.gz",
-      "sha256": "ad9081ec1dbf342d335a02e6f14e68f91d258813bb88b180f8ceaae9fd66424d",
-      "size": 1951143,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-amd64.tar.gz",
+      "sha256": "476671c9bb8486e8a00a8355038a4702f20ed17f55e9b122c835965b85a0b2f2",
+      "size": 2122541,
       "downloads": {
         "linux-amd64": {
-          "file": "apple-music-1.1.2-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-amd64.tar.gz",
-          "sha256": "ad9081ec1dbf342d335a02e6f14e68f91d258813bb88b180f8ceaae9fd66424d",
-          "size": 1951143
+          "file": "apple-music-1.2.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-amd64.tar.gz",
+          "sha256": "476671c9bb8486e8a00a8355038a4702f20ed17f55e9b122c835965b85a0b2f2",
+          "size": 2122541
         },
         "linux-arm64": {
-          "file": "apple-music-1.1.2-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/apple-music-1.1.2-linux-arm64.tar.gz",
-          "sha256": "8775ba3c5c0f24ae2ef2add89878909ee053ac61cc099dd58aa18acb0ab835ee",
-          "size": 1799772
+          "file": "apple-music-1.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-arm64.tar.gz",
+          "sha256": "6c1cca529bf886c81781e61f224746dc1774d4474c334555fcd2009af67b859d",
+          "size": 1955990
         }
       }
     },
     {
       "id": "cast-xiaomi",
       "name": "小米音箱投屏与小爱点歌",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "小米/小爱音箱局域网投屏播控、队列防循环守护、小爱语音点歌 Local-First 接管与纯 Rust 内置 FLAC 自动转 320kbps MP3 伴生流服务（Rust 原生静态二进制，进程外零密钥隔离，严守文件所有权单点）。",
       "capabilities": [
         "ui"
       ],
       "autostart": true,
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-amd64.tar.gz",
-      "sha256": "62d3a5b17dae0844c118f290957695734b2f09b81fe0f5d369de84a8210c41f1",
-      "size": 2781475,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/cast-xiaomi-1.0.7-linux-amd64.tar.gz",
+      "sha256": "a3cd73e6fcd6ba0315028ce2ce262e60de221e677c831a99b696759f35e94095",
+      "size": 2788966,
       "downloads": {
         "linux-amd64": {
-          "file": "cast-xiaomi-1.0.6-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-amd64.tar.gz",
-          "sha256": "62d3a5b17dae0844c118f290957695734b2f09b81fe0f5d369de84a8210c41f1",
-          "size": 2781475
+          "file": "cast-xiaomi-1.0.7-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/cast-xiaomi-1.0.7-linux-amd64.tar.gz",
+          "sha256": "a3cd73e6fcd6ba0315028ce2ce262e60de221e677c831a99b696759f35e94095",
+          "size": 2788966
         },
         "linux-arm64": {
-          "file": "cast-xiaomi-1.0.6-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/cast-xiaomi-1.0.6-linux-arm64.tar.gz",
-          "sha256": "941e8c18e74259f76c3afb2fcf20eb1f4843ee136b73f60c1583e3faf16d67d5",
-          "size": 2569977
+          "file": "cast-xiaomi-1.0.7-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/cast-xiaomi-1.0.7-linux-arm64.tar.gz",
+          "sha256": "95a1f33c33b069d5016d3583f98cdc9541083c968c3ac5a4373fce7fc46954bf",
+          "size": 2575760
         }
       }
     },
