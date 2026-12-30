@@ -166,28 +166,28 @@
     {
       "id": "script-source-runner",
       "name": "音源管理",
-      "version": "1.1.8",
-      "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、URL 订阅定时自动更新（沙箱预检 + 一键回滚）、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
+      "version": "1.2.0",
+      "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：纯 QuickJS-NG 零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、URL 订阅定时自动更新（沙箱预检 + 一键回滚）、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-amd64.tar.gz",
-      "sha256": "9e24fc6aae4bfd701444823f49f0d40ac6def44210dedc140259da72f49419b8",
-      "size": 3325403,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-2/script-source-runner-1.2.0-linux-amd64.tar.gz",
+      "sha256": "f01355df41f497bfaf6983c3f81d4caf24027f77bfb4b86217080e56fd3522a6",
+      "size": 3183775,
       "downloads": {
         "linux-amd64": {
-          "file": "script-source-runner-1.1.8-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-amd64.tar.gz",
-          "sha256": "9e24fc6aae4bfd701444823f49f0d40ac6def44210dedc140259da72f49419b8",
-          "size": 3325403
+          "file": "script-source-runner-1.2.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-2/script-source-runner-1.2.0-linux-amd64.tar.gz",
+          "sha256": "f01355df41f497bfaf6983c3f81d4caf24027f77bfb4b86217080e56fd3522a6",
+          "size": 3183775
         },
         "linux-arm64": {
-          "file": "script-source-runner-1.1.8-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-1/script-source-runner-1.1.8-linux-arm64.tar.gz",
-          "sha256": "c88a1f534a8e429ec689cf242eae0451bf75cf78369cc14aa1405ccb02c0594a",
-          "size": 3069006
+          "file": "script-source-runner-1.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-2/script-source-runner-1.2.0-linux-arm64.tar.gz",
+          "sha256": "442a59cd76f6d5b58d6796a928023ddb354e99332f74f33c561f1f3c680063ef",
+          "size": 2936630
         }
       }
     }
