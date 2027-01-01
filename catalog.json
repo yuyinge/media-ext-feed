@@ -60,27 +60,27 @@
     {
       "id": "chart-sync",
       "name": "榜单追更与边听边存",
-      "version": "1.1.8",
-      "description": "单平台切换浏览 6 平台官方榜单与 Top3 预览（五大国内平台接口全修复 + Billboard 多源兜底）+ Core 批量索引匹配秒级 16 榜追更 + 页面内自定义每日追更时间与快捷策略设置 + FLAC 无损铁令 + Core 单点 .m3u8 导出 + 边听边存真联动队列插件（Rust 原生静态二进制）。",
+      "version": "1.2.0",
+      "description": "单平台切换浏览 6 平台官方榜单与 Top3 预览 + 跨平台分享文案与安全短链解析 + 四分类候选点选校准 + 宿主 KV 版本化匹配缓存（上游异常严禁落库）+ 宿主 dismissed_skipped_count 透出 + Core 批量索引匹配 + FLAC 无损铁令 + Core 单点 .m3u8 导出 + 边听边存真联动队列插件（Rust 原生静态二进制）。",
       "capabilities": [
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/chart-sync-1.1.8-linux-amd64.tar.gz",
-      "sha256": "1246ecf24e8c5a30379b3be76fe9d00667bd98996892df4703551692c7083c9b",
-      "size": 3312771,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/chart-sync-1.2.0-linux-amd64.tar.gz",
+      "sha256": "c973769f4c97fafae6b8bf2725ebc46e2c00b81cc514df6c73768d0812a6e1c3",
+      "size": 3449775,
       "downloads": {
         "linux-amd64": {
-          "file": "chart-sync-1.1.8-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/chart-sync-1.1.8-linux-amd64.tar.gz",
-          "sha256": "1246ecf24e8c5a30379b3be76fe9d00667bd98996892df4703551692c7083c9b",
-          "size": 3312771
+          "file": "chart-sync-1.2.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/chart-sync-1.2.0-linux-amd64.tar.gz",
+          "sha256": "c973769f4c97fafae6b8bf2725ebc46e2c00b81cc514df6c73768d0812a6e1c3",
+          "size": 3449775
         },
         "linux-arm64": {
-          "file": "chart-sync-1.1.8-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/chart-sync-1.1.8-linux-arm64.tar.gz",
-          "sha256": "7cab513cf183b3235b5c1a907dc338d338baeba5d43d8f6eacfb36589568511d",
-          "size": 3096632
+          "file": "chart-sync-1.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/chart-sync-1.2.0-linux-arm64.tar.gz",
+          "sha256": "279d159a8d110ac44c02b9cf4a8beda8af1af3f8f8d85b86f2a720d870c92b9f",
+          "size": 3220416
         }
       }
     },
@@ -114,27 +114,27 @@
     {
       "id": "netease-sync",
       "name": "网易云同步",
-      "version": "1.1.5",
-      "description": "多平台个人歌单原子快照同步与本地自托管每日推荐插件（Rust 原生静态二进制）：优先接入 Core batch-match 索引实现千首大歌单秒级全量同步（老宿主平滑回退、真实错误 fail-closed），兼容网易云（wy）/ QQ音乐（tx）/ 酷狗（kg）/ 酷我（kw）分页全量原子快照同步、游标防串台与失败回滚保护，以及双模优雅降级每日推荐（零密钥回显、严守文件所有权单点）。",
+      "version": "1.2.0",
+      "description": "多平台个人歌单原子快照同步与本地自托管每日推荐插件（Rust 原生静态二进制）：支持平台分享文案与短链安全解析（逐跳 net_guard SSRF 防护、零 Cookie 跨站泄漏）、低置信候选四分类点选校准与版本化 KV 匹配缓存（上游故障绝不缓存）、Core batch-match 索引千首大歌单秒级同步、兼容宿主 dismissed_skipped_count 与双模优雅降级每日推荐（零密钥回显、严守文件所有权单点）。",
       "capabilities": [
         "schedule",
         "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25-2/netease-sync-1.1.5-linux-amd64.tar.gz",
-      "sha256": "e22b233596a2acb207bb14c6158795d27c8930be88e180681a0624a7048236bf",
-      "size": 2108674,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/netease-sync-1.2.0-linux-amd64.tar.gz",
+      "sha256": "15d7e32d89d2884ef93b1b555933ece883fdfcea6c2997fd8593de2671a306f5",
+      "size": 2205703,
       "downloads": {
         "linux-amd64": {
-          "file": "netease-sync-1.1.5-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25-2/netease-sync-1.1.5-linux-amd64.tar.gz",
-          "sha256": "e22b233596a2acb207bb14c6158795d27c8930be88e180681a0624a7048236bf",
-          "size": 2108674
+          "file": "netease-sync-1.2.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/netease-sync-1.2.0-linux-amd64.tar.gz",
+          "sha256": "15d7e32d89d2884ef93b1b555933ece883fdfcea6c2997fd8593de2671a306f5",
+          "size": 2205703
         },
         "linux-arm64": {
-          "file": "netease-sync-1.1.5-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.25-2/netease-sync-1.1.5-linux-arm64.tar.gz",
-          "sha256": "3339b538b59854f61aa25bd7c7d92077252f9ec644d352ef7507cf8e871cf9d8",
-          "size": 1942932
+          "file": "netease-sync-1.2.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/netease-sync-1.2.0-linux-arm64.tar.gz",
+          "sha256": "6495ecdbfaabd17ce75cdbddefb02c45bb35593753ea420fd468c2fb1e34de3a",
+          "size": 2036266
         }
       }
     },
@@ -175,7 +175,7 @@
     {
       "id": "script-source-runner",
       "name": "音源管理",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "description": "Rust 原生守护进程 + 内置嵌入式 QuickJS-NG 隔离沙箱运行的通用 LX Music / Ceru（澜音）/ MusicFree 自定义 JS 音源管理与取链插件：纯 QuickJS-NG 零 Node.js 外部依赖、每脚本独立 Runtime/Context 隔离、CallScope 原子取消与死循环毫秒级中断、原生 Pinned-DNS 防 SSRF、URL 订阅定时自动更新（沙箱预检 + 一键回滚）、短时 URL 缓存、30s 试听残片拦截与极简 3 段式管理界面（零密钥泄漏、零直接写库）。",
       "capabilities": [
         "source",
@@ -189,21 +189,21 @@
           "reason": "提供多平台在线搜索、歌手与专辑浏览及曲目发现能力，搭配音源管理即可一键试听"
         }
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/script-source-runner-1.2.3-linux-amd64.tar.gz",
-      "sha256": "c65f12efb44aec00fcc1488a1151797e42aa5d92eb0e916696f03469b48f95d9",
-      "size": 3285166,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/script-source-runner-1.3.0-linux-amd64.tar.gz",
+      "sha256": "b1f761e67b5fc31a038dcb02fa95fdafe05f2c7f8423a4610c3bfd937117300f",
+      "size": 3325077,
       "downloads": {
         "linux-amd64": {
-          "file": "script-source-runner-1.2.3-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/script-source-runner-1.2.3-linux-amd64.tar.gz",
-          "sha256": "c65f12efb44aec00fcc1488a1151797e42aa5d92eb0e916696f03469b48f95d9",
-          "size": 3285166
+          "file": "script-source-runner-1.3.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/script-source-runner-1.3.0-linux-amd64.tar.gz",
+          "sha256": "b1f761e67b5fc31a038dcb02fa95fdafe05f2c7f8423a4610c3bfd937117300f",
+          "size": 3325077
         },
         "linux-arm64": {
-          "file": "script-source-runner-1.2.3-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.31-1/script-source-runner-1.2.3-linux-arm64.tar.gz",
-          "sha256": "d30c4f8b066611218c8a6b84289a4fe807cfc09d97d93b93565552148f1037fb",
-          "size": 3034586
+          "file": "script-source-runner-1.3.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-2/script-source-runner-1.3.0-linux-arm64.tar.gz",
+          "sha256": "10ef7233abf680e33ee9195e1563cd4d3f6a9af8ca85b7debaf565e9398c2734",
+          "size": 3074823
         }
       }
     }
