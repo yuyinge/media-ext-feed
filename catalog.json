@@ -3,28 +3,30 @@
   "plugins": [
     {
       "id": "apple-music",
-      "name": "Apple Music 多区元数据、逐字歌词与 BYO 无损旁路",
-      "version": "1.2.0",
-      "description": "进程外零依赖 Apple Music（Rust 原生静态 musl 二进制）多区 storefront 目录检索、ISRC 精准命中、高清封面、专辑完整曲目表、原生 TTML 逐字歌词、零配额 audioTraits 无损规格预检与可选用户自备（BYO）旁路无损调度插件（0 AGPL/GPL、零 DRM 解密、Pinned DNS 防 SSRF、零密钥泄漏、零直接写库）。",
+      "name": "Apple Music 一体化无损引擎、多区元数据与逐字歌词",
+      "version": "2.0.0",
+      "description": "瘦插件包免 BYO 一体化进程外 Apple Music 插件（纯 Rust 静态 musl daemon，分发包零 Python 轮子、零 AGPL 源码）：支持首次网页一键按容器 Python ABI/架构自适应拉取最小依赖（不含 numpy）与 SyngUp/Hiro + Kotone 引擎（PyPI SHA-256 校验 + hiro doctor 10/10 冒烟门禁）、网页两步 2FA 登录、多区配额与 429 退避、纯 Python 层热更新与一键/自动回滚、清理运行时、纯 Rust ALAC/FLAC 无损校验、多区目录检索、ISRC 精准命中与原生 TTML 逐字歌词，并 100% 兼容可选 BYO 旁路与纯元数据模式。",
       "capabilities": [
         "source",
-        "metadata"
+        "metadata",
+        "schedule",
+        "ui"
       ],
-      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-amd64.tar.gz",
-      "sha256": "476671c9bb8486e8a00a8355038a4702f20ed17f55e9b122c835965b85a0b2f2",
-      "size": 2122541,
+      "download_url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-1/apple-music-2.0.0-linux-amd64.tar.gz",
+      "sha256": "a46c1f67bb23caa7932a2e61fee4a09df8925fe5741e63c506d7ddda6892bfdc",
+      "size": 2606406,
       "downloads": {
         "linux-amd64": {
-          "file": "apple-music-1.2.0-linux-amd64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-amd64.tar.gz",
-          "sha256": "476671c9bb8486e8a00a8355038a4702f20ed17f55e9b122c835965b85a0b2f2",
-          "size": 2122541
+          "file": "apple-music-2.0.0-linux-amd64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-1/apple-music-2.0.0-linux-amd64.tar.gz",
+          "sha256": "a46c1f67bb23caa7932a2e61fee4a09df8925fe5741e63c506d7ddda6892bfdc",
+          "size": 2606406
         },
         "linux-arm64": {
-          "file": "apple-music-1.2.0-linux-arm64.tar.gz",
-          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2026.12.30-5/apple-music-1.2.0-linux-arm64.tar.gz",
-          "sha256": "6c1cca529bf886c81781e61f224746dc1774d4474c334555fcd2009af67b859d",
-          "size": 1955990
+          "file": "apple-music-2.0.0-linux-arm64.tar.gz",
+          "url": "https://github.com/yuyinge/media-ext-feed/releases/download/r2027.01.01-1/apple-music-2.0.0-linux-arm64.tar.gz",
+          "sha256": "b7ab86f049b11de477d8f0d0223131570beebeea0194660738d54f23d6f7914e",
+          "size": 2411827
         }
       }
     },
